@@ -6,14 +6,15 @@ import os
 import json
 import time
 import pandas as pd
+import ta  # 替换 pandas_ta
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 from typing import Dict, Any
 
-# ================== 配置区 V31.03 连续25根K相对EMA200 + EMA发散已关闭 ==================
+# ================== 配置区 V31.04 使用 ta 库（Render 兼容） ==================
 CLASH_PROXY = 'http://127.0.0.1:7897'
-USE_PROXY = True
+USE_PROXY = True  # 本地运行时保持 True（需要代理访问 OKX），Render 上改为 False
 
 EMA_SHORT = 21
 EMA_MID = 55
@@ -27,11 +28,6 @@ PINBAR_UPPER_MULTIPLIER = 1.5
 SMALL_ENTITY_THRESHOLD = 0.0008
 SHADOW_RATIO_MIN = 0.60
 CONTINUOUS_K_COUNT = 25
-
-# 已关闭EMA发散报警
-# EMA_DIVERGE_CONFIRM_COUNT = 15
-# EMA_DIVERGE_STABLE_COUNT = 25
-# NOTIFY_INTERVAL_EMA_DIVERGE = 1800
 
 TOKEN = '8503611889:AAEYnSN3NjMqzYBe5QN4RbAr_2iII4ZwExA'
 MY_ID = '8001797733'
@@ -133,24 +129,21 @@ async def fetch_one(s, info):
             t, o5 = await asyncio.gather(t_task, o5_task)
             lp = float(t.get('last', 0)) if t.get('last') is not None else 0.0
             df = pd.DataFrame(o5, columns=['timestamp', 'open', 'high', 'low', 'close', 'volume'])
-            def calculate_ema(series, period):
-                if len(series) == 0:
-                    return pd.Series([0.0] * len(series))
-                ema = [series.iloc[0]] * len(series)
-                alpha = 2 / (period + 1)
-                for i in range(1, len(series)):
-                    ema[i] = series.iloc[i] * alpha + ema[i-1] * (1 - alpha)
-                return pd.Series(ema)
-            df['EMA_21'] = calculate_ema(df['close'], EMA_SHORT)
-            df['EMA_55'] = calculate_ema(df['close'], EMA_MID)
-            df['EMA_200'] = calculate_ema(df['close'], EMA_LONG)
+
+            # 使用 ta 库计算 EMA（替换 pandas_ta）
+            df['EMA_21'] = ta.trend.EMAIndicator(close=df['close'], window=EMA_SHORT).ema_indicator()
+            df['EMA_55'] = ta.trend.EMAIndicator(close=df['close'], window=EMA_MID).ema_indicator()
+            df['EMA_200'] = ta.trend.EMAIndicator(close=df['close'], window=EMA_LONG).ema_indicator()
+
             df['EMA_21'] = df['EMA_21'].ffill().fillna(0)
             df['EMA_55'] = df['EMA_55'].ffill().fillna(0)
             df['EMA_200'] = df['EMA_200'].ffill().fillna(0)
+
             recent = o5[-CHART_CANDLES_COUNT:]
             chart_ema_short = df['EMA_21'].tolist()[-CHART_CANDLES_COUNT:]
             chart_ema_mid = df['EMA_55'].tolist()[-CHART_CANDLES_COUNT:]
             chart_ema_long = df['EMA_200'].tolist()[-CHART_CANDLES_COUNT:]
+
             return {
                 "s": s,
                 "lp": lp,
@@ -170,19 +163,23 @@ async def fetch_one(s, info):
 
 async def main_loop():
     await asyncio.sleep(5)
+
     while True:
         app_state.refresh_event.clear()
         if not app_state.symbol_data:
             await asyncio.sleep(2)
             continue
+
         valid_symbols = [s for s in app_state.symbol_data.keys() if isinstance(s, str) and ':USDT' in s]
         tasks = [fetch_one(s, app_state.symbol_data[s]) for s in valid_symbols]
         results = await asyncio.gather(*tasks)
         app_state.cached_status = [r for r in results if r]
         current_time = time.time()
+
         below_all = []
         above_all = []
         others = []
+
         for r in app_state.cached_status:
             s = r['s']
             info = app_state.symbol_data.get(s, {})
@@ -190,11 +187,13 @@ async def main_loop():
                 r['tracker_msg'] = "暂停中"
                 others.append(r)
                 continue
+
             lp = r['lp']
             ema_short = r['ema_short']
             ema_mid = r['ema_mid']
             ema_long = r['ema_long']
             raw_ohlcv = r['raw_ohlcv']
+
             tr = app_state.strategy_tracker.get(s)
             if not tr:
                 tr = {
@@ -202,16 +201,16 @@ async def main_loop():
                     "shadow_check_count": 0,
                     "pending_ts": None,
                     "last_candle_ts": 0,
-                    # 发散相关字段已移除
                 }
                 app_state.strategy_tracker[s] = tr
 
             approach_touch_200_allowed = (current_time - tr.get('last_approach_touch_200_time', 0) >= NOTIFY_INTERVAL_APPROACH_TOUCH_200)
             extra_msg = ""
+
             is_below_all = False
             is_above_all = False
 
-            # 连续25根K相对EMA200趋势判断（保留）
+            # 连续25根K相对EMA200趋势判断
             is_bull_trend = False
             is_bear_trend = False
             if len(raw_ohlcv) >= CONTINUOUS_K_COUNT and len(ema_long) >= CONTINUOUS_K_COUNT:
@@ -231,11 +230,7 @@ async def main_loop():
                     is_below_all = True
                     extra_msg += " 📉 空头趋势确立（连续25根<EMA200 + 21/55<200）"
 
-            # ================== EMA排列发散报警已关闭 ==================
-            # if len(ema_short) >= 3 and len(ema_mid) >= 3 and len(ema_long) >= 3:
-            #     ... （已删除）
-
-            # 即将触及EMA200报警（保留）
+            # 即将触及EMA200报警
             approach_200_enabled = app_state.price_alerts.get(s, {}).get("approach_touch_200", False)
             if approach_200_enabled and len(ema_long) >= 1:
                 ema200 = ema_long[-1]
@@ -266,7 +261,7 @@ async def main_loop():
                             tr['last_approach_touch_200_time'] = current_time
                             tr['shadow_check_count'] = 0
 
-            # 长上影/长下影拒绝报警（保留）
+            # 长上影/长下影拒绝报警
             if (current_time - tr.get('last_approach_touch_200_time', 0) < NOTIFY_INTERVAL_APPROACH_TOUCH_200 and tr.get('shadow_check_count', 0) < SHADOW_CHECK_COUNT):
                 if raw_ohlcv and len(raw_ohlcv) >= 2:
                     current_candle_ts = raw_ohlcv[-1][0]
@@ -411,7 +406,7 @@ async def index():
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SIG MATRIX V31.03 连续25根K相对EMA200（EMA发散已关闭）</title>
+    <title>SIG MATRIX V31.04</title>
     <style>
         body { font-family: Arial, sans-serif; background: #121212; color: #e0e0e0; margin: 0; padding: 20px; }
         h1 { text-align: center; color: #00ff00; }
@@ -446,7 +441,7 @@ async def index():
         首次加载需拉取数据，耐心等待～
     </div>
     <div id="main-content">
-        <h1>SIG MATRIX V31.03 连续25根K相对EMA200（EMA发散已关闭）</h1>
+        <h1>SIG MATRIX V31.04</h1>
         <input type="text" id="search" placeholder="搜索币种（如 BTC、ETH）" oninput="filterCards()">
         <div id="add-form">
             <input type="text" id="add-symbol" placeholder="输入币种，如 BTC">
@@ -657,6 +652,7 @@ async def index():
 </body>
 </html>
 """
+
 if __name__ == "__main__":
     import os
     port = int(os.environ.get("PORT", 8000))
