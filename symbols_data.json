@@ -1,0 +1,288 @@
+{
+    "symbols": {
+        "BTC/USDT:USDT": {
+            "paused": false
+        },
+        "SOL/USDT:USDT": {
+            "paused": false
+        },
+        "IP/USDT:USDT": {
+            "paused": false
+        },
+        "HYPE/USDT:USDT": {
+            "paused": false
+        },
+        "XPL/USDT:USDT": {
+            "paused": false
+        },
+        "H/USDT:USDT": {
+            "paused": false
+        },
+        "CC/USDT:USDT": {
+            "paused": false
+        },
+        "BNB/USDT:USDT": {
+            "paused": false
+        },
+        "TRUMP/USDT:USDT": {
+            "paused": false
+        },
+        "WLD/USDT:USDT": {
+            "paused": false
+        },
+        "NEAR/USDT:USDT": {
+            "paused": false
+        },
+        "ACT/USDT:USDT": {
+            "paused": false
+        },
+        "WIF/USDT:USDT": {
+            "paused": false
+        },
+        "PENGU/USDT:USDT": {
+            "paused": false
+        },
+        "PEPE/USDT:USDT": {
+            "paused": false
+        },
+        "POL/USDT:USDT": {
+            "paused": false
+        },
+        "FARTCOIN/USDT:USDT": {
+            "paused": false
+        },
+        "ETH/USDT:USDT": {
+            "paused": false
+        },
+        "DOGE/USDT:USDT": {
+            "paused": false
+        },
+        "XRP/USDT:USDT": {
+            "paused": false
+        },
+        "BEAT/USDT:USDT": {
+            "paused": false
+        },
+        "DASH/USDT:USDT": {
+            "paused": false
+        },
+        "SUI/USDT:USDT": {
+            "paused": false
+        },
+        "BERA/USDT:USDT": {
+            "paused": true
+        },
+        "ADA/USDT:USDT": {
+            "paused": false
+        },
+        "ASTER/USDT:USDT": {
+            "paused": false
+        },
+        "ICP/USDT:USDT": {
+            "paused": false
+        },
+        "BREV/USDT:USDT": {
+            "paused": false
+        },
+        "AVAX/USDT:USDT": {
+            "paused": false
+        },
+        "AXS/USDT:USDT": {
+            "paused": true
+        },
+        "DOT/USDT:USDT": {
+            "paused": false
+        },
+        "WLFI/USDT:USDT": {
+            "paused": false
+        },
+        "PIPPIN/USDT:USDT": {
+            "paused": false
+        },
+        "UNI/USDT:USDT": {
+            "paused": false
+        },
+        "AAVE/USDT:USDT": {
+            "paused": false
+        },
+        "BONK/USDT:USDT": {
+            "paused": false
+        },
+        "OP/USDT:USDT": {
+            "paused": false
+        },
+        "ENA/USDT:USDT": {
+            "paused": false
+        },
+        "ZKP/USDT:USDT": {
+            "paused": false
+        },
+        "FIL/USDT:USDT": {
+            "paused": false
+        },
+        "BCH/USDT:USDT": {
+            "paused": false
+        },
+        "LTC/USDT:USDT": {
+            "paused": false
+        },
+        "LINK/USDT:USDT": {
+            "paused": false
+        },
+        "OKB/USDT:USDT": {
+            "paused": false
+        },
+        "LINEA/USDT:USDT": {
+            "paused": false
+        },
+        "XAU/USDT:USDT": {
+            "paused": false
+        },
+        "ZEC/USDT:USDT": {
+            "paused": false
+        }
+    },
+    "price_alerts": {
+        "BTC/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "SOL/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "IP/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "HYPE/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "XPL/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "H/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "CC/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "BNB/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "TRUMP/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "WLD/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "NEAR/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "ACT/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "WIF/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "PENGU/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "PEPE/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "POL/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "FARTCOIN/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "ETH/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "DOGE/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "XRP/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "BEAT/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "DASH/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "SUI/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "BERA/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "ADA/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "ASTER/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "ICP/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "BREV/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "AVAX/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "AXS/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "DOT/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "WLFI/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "PIPPIN/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "UNI/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "AAVE/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "BONK/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "OP/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "ENA/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "ZKP/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "FIL/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "BCH/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "LTC/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "LINK/USDT:USDT": {
+            "approach_touch_200": true
+        },
+        "OKB/USDT:USDT": {
+            "approach_touch_200": false
+        },
+        "LINEA/USDT:USDT": {
+            "approach_touch_200": false
+        },
+        "XAU/USDT:USDT": {
+            "approach_touch_200": false
+        },
+        "ZEC/USDT:USDT": {
+            "approach_touch_200": false
+        }
+    }
+}

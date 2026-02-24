@@ -1,0 +1,959 @@
+{
+    "GIGGLE/USDT:USDT": [
+        {
+            "entry": 67.79,
+            "exit": 68.0,
+            "pnl": -0.31,
+            "time": "2025-12-30 02:57"
+        },
+        {
+            "entry": 67.06,
+            "exit": 66.57,
+            "pnl": -0.73,
+            "time": "2025-12-31 23:44",
+            "type": "long",
+            "strategy": "MACD"
+        },
+        {
+            "entry": 66.57,
+            "exit": 67.2,
+            "pnl": -0.95,
+            "time": "2026-01-01 09:04",
+            "type": "short"
+        }
+    ],
+    "ZEC/USDT:USDT": [
+        {
+            "entry": 546.6,
+            "exit": 547.73,
+            "pnl": -0.21,
+            "time": "2025-12-30 04:39"
+        },
+        {
+            "entry": 534.29,
+            "exit": 533.13,
+            "pnl": -0.22,
+            "time": "2025-12-30 16:57",
+            "type": "long"
+        },
+        {
+            "entry": 521.91,
+            "exit": 525.02,
+            "pnl": -0.6,
+            "time": "2026-01-01 19:39",
+            "type": "short"
+        },
+        {
+            "entry": 491.41,
+            "exit": 495.28,
+            "pnl": -0.79,
+            "time": "2026-01-03 10:03",
+            "type": "short"
+        }
+    ],
+    "AVNT/USDT:USDT": [
+        {
+            "entry": 0.3939,
+            "exit": 0.3965,
+            "pnl": -0.66,
+            "time": "2025-12-30 05:05"
+        }
+    ],
+    "H/USDT:USDT": [
+        {
+            "entry": 0.1626,
+            "exit": 0.16371,
+            "pnl": -0.68,
+            "time": "2025-12-30 05:13"
+        },
+        {
+            "entry": 0.17085,
+            "exit": 0.169,
+            "pnl_pct": -10.83,
+            "pnl_usdt": -5.41,
+            "time": "2026-01-05 02:33",
+            "type": "long"
+        },
+        {
+            "entry": 0.16734,
+            "exit": 0.16537,
+            "pnl_pct": -11.77,
+            "pnl_usdt": -5.89,
+            "time": "2026-01-05 07:13",
+            "type": "long"
+        }
+    ],
+    "ZBT/USDT:USDT": [
+        {
+            "entry": 0.1709,
+            "exit": 0.17177,
+            "pnl": -0.51,
+            "time": "2025-12-30 07:20"
+        },
+        {
+            "entry": 0.16468,
+            "exit": 0.16698,
+            "pnl": 1.4,
+            "time": "2025-12-30 16:05",
+            "type": "long"
+        },
+        {
+            "entry": 0.15845,
+            "exit": 0.15587,
+            "pnl": -1.63,
+            "time": "2025-12-30 22:43",
+            "type": "long"
+        },
+        {
+            "entry": 0.15592,
+            "exit": 0.16209,
+            "pnl": -3.96,
+            "time": "2026-01-01 15:49",
+            "type": "short"
+        }
+    ],
+    "RAVE/USDT:USDT": [
+        {
+            "entry": 0.45134,
+            "exit": 0.45752,
+            "pnl": -1.37,
+            "time": "2025-12-30 14:48",
+            "type": "short"
+        },
+        {
+            "entry": 0.46714,
+            "exit": 0.47153,
+            "pnl": -0.94,
+            "time": "2026-01-04 07:00",
+            "type": "short"
+        },
+        {
+            "entry": 0.47221,
+            "exit": 0.47589,
+            "pnl": -0.78,
+            "time": "2026-01-04 07:22",
+            "type": "short"
+        },
+        {
+            "entry": 0.47516,
+            "exit": 0.47568,
+            "pnl": -0.11,
+            "time": "2026-01-04 07:23",
+            "type": "short"
+        },
+        {
+            "entry": 0.47486,
+            "exit": 0.4757,
+            "pnl": -0.18,
+            "time": "2026-01-04 07:24",
+            "type": "short"
+        },
+        {
+            "entry": 0.47544,
+            "exit": 0.47609,
+            "pnl": -0.14,
+            "time": "2026-01-04 07:25",
+            "type": "short"
+        },
+        {
+            "entry": 0.40791,
+            "exit": 0.41282,
+            "pnl_pct": -12.04,
+            "pnl_usdt": -6.02,
+            "time": "2026-01-05 06:30",
+            "type": "short"
+        }
+    ],
+    "XRP/USDT:USDT": [
+        {
+            "entry": 1.8575,
+            "exit": 1.861,
+            "pnl": -0.19,
+            "time": "2025-12-30 15:38",
+            "type": "short"
+        },
+        {
+            "entry": 1.8625,
+            "exit": 1.8633,
+            "pnl": -0.04,
+            "time": "2025-12-30 19:49",
+            "type": "short"
+        },
+        {
+            "entry": 2.0205,
+            "exit": 2.0271,
+            "pnl": -0.33,
+            "time": "2026-01-04 08:05",
+            "type": "short"
+        }
+    ],
+    "0G/USDT:USDT": [
+        {
+            "entry": 0.9804,
+            "exit": 0.9751,
+            "pnl": -0.54,
+            "time": "2025-12-30 15:58",
+            "type": "long"
+        },
+        {
+            "entry": 0.9918,
+            "exit": 0.9962,
+            "pnl": -0.44,
+            "time": "2025-12-30 19:12",
+            "type": "short"
+        },
+        {
+            "entry": 0.9782,
+            "exit": 0.9823,
+            "pnl": -0.42,
+            "time": "2026-01-03 07:41",
+            "type": "short"
+        }
+    ],
+    "BCH/USDT:USDT": [
+        {
+            "entry": 600.2,
+            "exit": 597.4,
+            "pnl": -0.47,
+            "time": "2025-12-30 16:15",
+            "type": "long"
+        },
+        {
+            "entry": 642.8,
+            "exit": 638.3,
+            "pnl_pct": -7.0,
+            "pnl_usdt": -3.5,
+            "time": "2026-01-04 20:44",
+            "type": "long"
+        }
+    ],
+    "HYPE/USDT:USDT": [
+        {
+            "entry": 26.117,
+            "exit": 26.017,
+            "pnl": 0.38,
+            "time": "2025-12-30 17:55",
+            "type": "short"
+        },
+        {
+            "entry": 25.684,
+            "exit": 25.841,
+            "pnl": -0.61,
+            "time": "2026-01-01 17:45",
+            "type": "short"
+        },
+        {
+            "entry": 24.84,
+            "exit": 24.987,
+            "pnl": -0.59,
+            "time": "2026-01-03 14:05",
+            "type": "short"
+        },
+        {
+            "entry": 24.949,
+            "exit": 25.084,
+            "pnl": -0.54,
+            "time": "2026-01-04 02:31",
+            "type": "short"
+        },
+        {
+            "entry": 25.066,
+            "exit": 25.14,
+            "pnl": -0.3,
+            "time": "2026-01-04 05:39",
+            "type": "short"
+        },
+        {
+            "entry": 25.423,
+            "exit": 25.589,
+            "pnl_pct": -6.53,
+            "pnl_usdt": -3.26,
+            "time": "2026-01-04 22:15",
+            "type": "short"
+        },
+        {
+            "entry": 25.531,
+            "exit": 25.697,
+            "pnl_pct": -6.5,
+            "pnl_usdt": -3.25,
+            "time": "2026-01-04 22:35",
+            "type": "short"
+        },
+        {
+            "entry": 25.743,
+            "exit": 25.96,
+            "pnl_pct": -8.43,
+            "pnl_usdt": -4.21,
+            "time": "2026-01-04 23:17",
+            "type": "short"
+        }
+    ],
+    "ADA/USDT:USDT": [
+        {
+            "entry": 0.3539,
+            "exit": 0.3547,
+            "pnl": -0.23,
+            "time": "2025-12-30 18:44",
+            "type": "short"
+        },
+        {
+            "entry": 0.3387,
+            "exit": 0.3398,
+            "pnl": -0.32,
+            "time": "2026-01-01 19:41",
+            "type": "short"
+        },
+        {
+            "entry": 0.392,
+            "exit": 0.3924,
+            "pnl": -0.1,
+            "time": "2026-01-04 08:07",
+            "type": "short"
+        },
+        {
+            "entry": 0.3923,
+            "exit": 0.3926,
+            "pnl": -0.08,
+            "time": "2026-01-04 08:08",
+            "type": "short"
+        },
+        {
+            "entry": 0.3918,
+            "exit": 0.3927,
+            "pnl": -0.23,
+            "time": "2026-01-04 08:10",
+            "type": "short"
+        }
+    ],
+    "XPL/USDT:USDT": [
+        {
+            "entry": 0.1696,
+            "exit": 0.1672,
+            "pnl": -1.42,
+            "time": "2026-01-01 00:42",
+            "type": "long",
+            "strategy": "MACD"
+        },
+        {
+            "entry": 0.1633,
+            "exit": 0.1662,
+            "pnl": -1.78,
+            "time": "2026-01-01 16:52",
+            "type": "short"
+        },
+        {
+            "entry": 0.1689,
+            "exit": 0.1711,
+            "pnl": -1.3,
+            "time": "2026-01-01 21:42",
+            "type": "short"
+        },
+        {
+            "entry": 0.1915,
+            "exit": 0.1887,
+            "pnl": -1.46,
+            "time": "2026-01-04 10:01",
+            "type": "long"
+        },
+        {
+            "entry": 0.189,
+            "exit": 0.1895,
+            "pnl": 0.26,
+            "time": "2026-01-04 10:02",
+            "type": "long"
+        },
+        {
+            "entry": 0.194,
+            "exit": 0.1912,
+            "pnl_pct": -14.43,
+            "pnl_usdt": -7.22,
+            "time": "2026-01-05 03:11",
+            "type": "long"
+        }
+    ],
+    "IP/USDT:USDT": [
+        {
+            "entry": 1.675,
+            "exit": 1.707,
+            "pnl": -1.91,
+            "time": "2026-01-01 01:32",
+            "type": "short",
+            "strategy": "MACD"
+        },
+        {
+            "entry": 2.108,
+            "exit": 2.123,
+            "pnl": -0.71,
+            "time": "2026-01-04 08:24",
+            "type": "short"
+        },
+        {
+            "entry": 2.136,
+            "exit": 2.108,
+            "pnl_pct": -13.11,
+            "pnl_usdt": -6.55,
+            "time": "2026-01-05 06:31",
+            "type": "long"
+        }
+    ],
+    "ASTER/USDT:USDT": [
+        {
+            "entry": 0.6918,
+            "exit": 0.6865,
+            "pnl": -0.77,
+            "time": "2026-01-01 02:50",
+            "type": "long",
+            "strategy": "MACD"
+        },
+        {
+            "entry": 0.7493,
+            "exit": 0.7503,
+            "pnl": -0.13,
+            "time": "2026-01-04 02:37",
+            "type": "short"
+        }
+    ],
+    "PIPPIN/USDT:USDT": [
+        {
+            "entry": 0.39159,
+            "exit": 0.3973,
+            "pnl": -1.46,
+            "time": "2026-01-01 12:38",
+            "type": "short"
+        },
+        {
+            "entry": 0.38505,
+            "exit": 0.39231,
+            "pnl": -1.89,
+            "time": "2026-01-03 02:35",
+            "type": "short"
+        }
+    ],
+    "CC/USDT:USDT": [
+        {
+            "entry": 0.16014,
+            "exit": 0.16393,
+            "pnl": -2.37,
+            "time": "2026-01-01 17:07",
+            "type": "short"
+        },
+        {
+            "entry": 0.14925,
+            "exit": 0.14741,
+            "pnl_pct": -12.33,
+            "pnl_usdt": -6.16,
+            "time": "2026-01-04 22:40",
+            "type": "long"
+        }
+    ],
+    "FARTCOIN/USDT:USDT": [
+        {
+            "entry": 0.2746,
+            "exit": 0.2766,
+            "pnl": -0.73,
+            "time": "2026-01-01 23:42",
+            "type": "short"
+        },
+        {
+            "entry": 0.3402,
+            "exit": 0.3441,
+            "pnl": -1.15,
+            "time": "2026-01-04 06:24",
+            "type": "short"
+        },
+        {
+            "entry": 0.3441,
+            "exit": 0.3462,
+            "pnl": -0.61,
+            "time": "2026-01-04 06:31",
+            "type": "short"
+        },
+        {
+            "entry": 0.3648,
+            "exit": 0.3595,
+            "pnl_pct": -14.53,
+            "pnl_usdt": -7.26,
+            "time": "2026-01-05 04:00",
+            "type": "long"
+        }
+    ],
+    "UNI/USDT:USDT": [
+        {
+            "entry": 5.719,
+            "exit": 5.756,
+            "pnl": -0.65,
+            "time": "2026-01-02 01:23",
+            "type": "short"
+        },
+        {
+            "entry": 5.867,
+            "exit": 5.893,
+            "pnl": -0.44,
+            "time": "2026-01-04 00:54",
+            "type": "short"
+        },
+        {
+            "entry": 5.905,
+            "exit": 5.863,
+            "pnl_pct": -7.11,
+            "pnl_usdt": -3.56,
+            "time": "2026-01-05 02:39",
+            "type": "long"
+        },
+        {
+            "entry": 5.891,
+            "exit": 5.847,
+            "pnl_pct": -7.47,
+            "pnl_usdt": -3.73,
+            "time": "2026-01-05 03:06",
+            "type": "long"
+        }
+    ],
+    "USELESS/USDT:USDT": [
+        {
+            "entry": 0.07423,
+            "exit": 0.07767,
+            "pnl": -4.63,
+            "time": "2026-01-02 03:07",
+            "type": "short"
+        }
+    ],
+    "TRUMP/USDT:USDT": [
+        {
+            "entry": 4.775,
+            "exit": 4.798,
+            "pnl": -0.48,
+            "time": "2026-01-02 03:11",
+            "type": "short"
+        }
+    ],
+    "XTZ/USDT:USDT": [
+        {
+            "entry": 0.5029,
+            "exit": 0.5045,
+            "pnl": -0.32,
+            "time": "2026-01-02 03:45",
+            "type": "short"
+        }
+    ],
+    "SUI/USDT:USDT": [
+        {
+            "entry": 1.4387,
+            "exit": 1.4475,
+            "pnl": -0.61,
+            "time": "2026-01-02 03:51",
+            "type": "short"
+        },
+        {
+            "entry": 1.6602,
+            "exit": 1.6676,
+            "pnl": -0.45,
+            "time": "2026-01-04 07:41",
+            "type": "short"
+        },
+        {
+            "entry": 1.6678,
+            "exit": 1.6805,
+            "pnl": -0.76,
+            "time": "2026-01-04 08:04",
+            "type": "short"
+        }
+    ],
+    "NEAR/USDT:USDT": [
+        {
+            "entry": 1.602,
+            "exit": 1.613,
+            "pnl": -0.69,
+            "time": "2026-01-02 04:48",
+            "type": "short"
+        }
+    ],
+    "AIXBT/USDT:USDT": [
+        {
+            "entry": 0.03708,
+            "exit": 0.0383,
+            "pnl": -3.29,
+            "time": "2026-01-02 04:54",
+            "type": "short"
+        },
+        {
+            "entry": 0.03842,
+            "exit": 0.03891,
+            "pnl": -1.28,
+            "time": "2026-01-02 20:36",
+            "type": "short"
+        }
+    ],
+    "PENGU/USDT:USDT": [
+        {
+            "entry": 0.009496,
+            "exit": 0.009581,
+            "pnl": -0.9,
+            "time": "2026-01-02 11:42",
+            "type": "short"
+        },
+        {
+            "entry": 0.010964,
+            "exit": 0.011083,
+            "pnl": -1.09,
+            "time": "2026-01-04 06:36",
+            "type": "short"
+        }
+    ],
+    "WIF/USDT:USDT": [
+        {
+            "entry": 0.2987,
+            "exit": 0.302,
+            "pnl": -1.1,
+            "time": "2026-01-02 14:02",
+            "type": "short"
+        }
+    ],
+    "NEIRO/USDT:USDT": [
+        {
+            "entry": 0.0001264,
+            "exit": 0.0001286,
+            "pnl": -1.74,
+            "time": "2026-01-02 20:08",
+            "type": "short"
+        }
+    ],
+    "FLOW/USDT:USDT": [
+        {
+            "entry": 0.0878,
+            "exit": 0.0896,
+            "pnl": -2.05,
+            "time": "2026-01-03 01:12",
+            "type": "short"
+        }
+    ],
+    "JELLYJELLY/USDT:USDT": [
+        {
+            "entry": 0.06169,
+            "exit": 0.06269,
+            "pnl": -1.62,
+            "time": "2026-01-03 04:11",
+            "type": "short"
+        }
+    ],
+    "ONT/USDT:USDT": [
+        {
+            "entry": 0.06507,
+            "exit": 0.06594,
+            "pnl": -1.34,
+            "time": "2026-01-03 08:02",
+            "type": "short"
+        }
+    ],
+    "ACT/USDT:USDT": [
+        {
+            "entry": 0.02934,
+            "exit": 0.02968,
+            "pnl": -1.16,
+            "time": "2026-01-03 10:09",
+            "type": "short"
+        },
+        {
+            "entry": 0.02779,
+            "exit": 0.02807,
+            "pnl_pct": -10.08,
+            "pnl_usdt": -5.04,
+            "time": "2026-01-04 21:50",
+            "type": "short"
+        },
+        {
+            "entry": 0.02875,
+            "exit": 0.02917,
+            "pnl_pct": -14.61,
+            "pnl_usdt": -7.3,
+            "time": "2026-01-04 23:11",
+            "type": "short"
+        }
+    ],
+    "PUMP/USDT:USDT": [
+        {
+            "entry": 0.002251,
+            "exit": 0.002281,
+            "pnl": -1.33,
+            "time": "2026-01-03 22:38",
+            "type": "short"
+        },
+        {
+            "entry": 0.002292,
+            "exit": 0.002297,
+            "pnl": -0.22,
+            "time": "2026-01-04 01:02",
+            "type": "short"
+        }
+    ],
+    "PIEVERSE/USDT:USDT": [
+        {
+            "entry": 0.7285,
+            "exit": 0.7164,
+            "pnl": -1.66,
+            "time": "2026-01-03 23:55",
+            "type": "long"
+        },
+        {
+            "entry": 0.7391,
+            "exit": 0.7234,
+            "pnl_pct": -21.24,
+            "pnl_usdt": -10.62,
+            "time": "2026-01-04 23:28",
+            "type": "long"
+        },
+        {
+            "entry": 0.72,
+            "exit": 0.7016,
+            "pnl_pct": -25.56,
+            "pnl_usdt": -12.78,
+            "time": "2026-01-05 00:10",
+            "type": "long"
+        }
+    ],
+    "AVAX/USDT:USDT": [
+        {
+            "entry": 13.86,
+            "exit": 13.829,
+            "pnl": -0.22,
+            "time": "2026-01-04 00:03",
+            "type": "long"
+        },
+        {
+            "entry": 14.071,
+            "exit": 14.006,
+            "pnl_pct": -4.62,
+            "pnl_usdt": -2.31,
+            "time": "2026-01-05 03:13",
+            "type": "long"
+        }
+    ],
+    "WLD/USDT:USDT": [
+        {
+            "entry": 0.5791,
+            "exit": 0.5838,
+            "pnl": -0.81,
+            "time": "2026-01-04 00:44",
+            "type": "short"
+        }
+    ],
+    "LTC/USDT:USDT": [
+        {
+            "entry": 81.87,
+            "exit": 82.14,
+            "pnl": -0.33,
+            "time": "2026-01-04 01:30",
+            "type": "short"
+        },
+        {
+            "entry": 82.23,
+            "exit": 82.39,
+            "pnl": -0.19,
+            "time": "2026-01-04 02:18",
+            "type": "short"
+        },
+        {
+            "entry": 82.22,
+            "exit": 81.86,
+            "pnl_pct": -4.38,
+            "pnl_usdt": -2.19,
+            "time": "2026-01-05 03:06",
+            "type": "long"
+        }
+    ],
+    "BEAT/USDT:USDT": [
+        {
+            "entry": 0.8338,
+            "exit": 0.84887,
+            "pnl": -1.81,
+            "time": "2026-01-04 01:57",
+            "type": "short"
+        },
+        {
+            "entry": 0.78975,
+            "exit": 0.8026,
+            "pnl_pct": -16.27,
+            "pnl_usdt": -8.14,
+            "time": "2026-01-05 00:16",
+            "type": "short"
+        },
+        {
+            "entry": 0.81791,
+            "exit": 0.83268,
+            "pnl_pct": -18.06,
+            "pnl_usdt": -9.03,
+            "time": "2026-01-05 01:15",
+            "type": "short"
+        }
+    ],
+    "FIL/USDT:USDT": [
+        {
+            "entry": 1.486,
+            "exit": 1.497,
+            "pnl": -0.74,
+            "time": "2026-01-04 04:34",
+            "type": "short"
+        },
+        {
+            "entry": 1.493,
+            "exit": 1.498,
+            "pnl": -0.33,
+            "time": "2026-01-04 05:31",
+            "type": "short"
+        }
+    ],
+    "SOL/USDT:USDT": [
+        {
+            "entry": 132.16,
+            "exit": 132.2,
+            "pnl": -0.03,
+            "time": "2026-01-04 05:21",
+            "type": "short"
+        },
+        {
+            "entry": 134.12,
+            "exit": 133.61,
+            "pnl_pct": -3.8,
+            "pnl_usdt": -1.9,
+            "time": "2026-01-05 03:04",
+            "type": "long"
+        }
+    ],
+    "BNB/USDT:USDT": [
+        {
+            "entry": 877.5,
+            "exit": 878.4,
+            "pnl": -0.1,
+            "time": "2026-01-04 05:27",
+            "type": "short"
+        },
+        {
+            "entry": 878.4,
+            "exit": 879.6,
+            "pnl": -0.14,
+            "time": "2026-01-04 06:13",
+            "type": "short"
+        },
+        {
+            "entry": 879.0,
+            "exit": 879.1,
+            "pnl": -0.01,
+            "time": "2026-01-04 06:17",
+            "type": "short"
+        },
+        {
+            "entry": 879.0,
+            "exit": 879.2,
+            "pnl": -0.02,
+            "time": "2026-01-04 06:19",
+            "type": "short"
+        }
+    ],
+    "LINK/USDT:USDT": [
+        {
+            "entry": 13.173,
+            "exit": 13.221,
+            "pnl": -0.36,
+            "time": "2026-01-04 05:32",
+            "type": "short"
+        },
+        {
+            "entry": 13.4,
+            "exit": 13.337,
+            "pnl_pct": -4.7,
+            "pnl_usdt": -2.35,
+            "time": "2026-01-05 03:07",
+            "type": "long"
+        }
+    ],
+    "ETH/USDT:USDT": [
+        {
+            "entry": 3119.27,
+            "exit": 3126.4,
+            "pnl": -0.23,
+            "time": "2026-01-04 05:33",
+            "type": "short"
+        },
+        {
+            "entry": 3122.57,
+            "exit": 3126.46,
+            "pnl": -0.12,
+            "time": "2026-01-04 07:18",
+            "type": "short"
+        }
+    ],
+    "AAVE/USDT:USDT": [
+        {
+            "entry": 162.07,
+            "exit": 162.43,
+            "pnl": -0.22,
+            "time": "2026-01-04 07:00",
+            "type": "short"
+        },
+        {
+            "entry": 163.51,
+            "exit": 162.44,
+            "pnl_pct": -6.54,
+            "pnl_usdt": -3.27,
+            "time": "2026-01-05 03:06",
+            "type": "long"
+        }
+    ],
+    "NIGHT/USDT:USDT": [
+        {
+            "entry": 0.091137,
+            "exit": 0.090604,
+            "pnl": -0.58,
+            "time": "2026-01-04 10:16",
+            "type": "long"
+        },
+        {
+            "entry": 0.09054,
+            "exit": 0.0894,
+            "pnl_pct": -12.59,
+            "pnl_usdt": -6.3,
+            "time": "2026-01-04 20:13",
+            "type": "long"
+        }
+    ],
+    "DOGE/USDT:USDT": [
+        {
+            "entry": 0.14981,
+            "exit": 0.14842,
+            "pnl_pct": -9.28,
+            "pnl_usdt": -4.64,
+            "time": "2026-01-05 03:07",
+            "type": "long"
+        }
+    ],
+    "BTC/USDT:USDT": [
+        {
+            "entry": 91060.7,
+            "exit": 90943.3,
+            "pnl_pct": -1.29,
+            "pnl_usdt": -0.64,
+            "time": "2026-01-05 03:08",
+            "type": "long"
+        }
+    ],
+    "DOT/USDT:USDT": [
+        {
+            "entry": 2.138,
+            "exit": 2.12,
+            "pnl_pct": -8.42,
+            "pnl_usdt": -4.21,
+            "time": "2026-01-05 03:09",
+            "type": "long"
+        }
+    ],
+    "PEPE/USDT:USDT": [
+        {
+            "entry": 6.901e-06,
+            "exit": 6.786e-06,
+            "pnl_pct": -16.66,
+            "pnl_usdt": -8.33,
+            "time": "2026-01-05 03:13",
+            "type": "long"
+        }
+    ]
+}
